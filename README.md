@@ -12,6 +12,8 @@ Este repositório documenta o desenvolvimento da **Gestão Casa Jardine**, uma p
 
 ---
 
+Link: https://gestao.casajardineeventos.com.br/
+
 Sistema web administrativo para gestão da Casa Jardine, com autenticação, páginas protegidas, cadastro e consulta de usuários, clientes, parceiros, eventos, calendário, documentos e relatórios.
 
 ## ✨ Funcionalidades
