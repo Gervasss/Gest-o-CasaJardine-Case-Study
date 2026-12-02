@@ -6,6 +6,12 @@
 ![Firebase](https://img.shields.io/badge/Firebase-12-FFCA28?logo=firebase&logoColor=111)
 ![Redux](https://img.shields.io/badge/Redux_Toolkit-2-764ABC?logo=redux&logoColor=fff)
 
+Este repositório documenta o desenvolvimento da **Gestão Casa Jardine**, uma plataforma centralizada projetada para otimizar a operação interna da empresa.
+
+> **Nota:** Por razões de confidencialidade e propriedade intelectual vinculadas ao meu trabalho , o código-fonte original deste projeto é privado. Dados sensíveis foram omitidos para preservar a integridade corporativa.
+
+---
+
 Sistema web administrativo para gestão da Casa Jardine, com autenticação, páginas protegidas, cadastro e consulta de usuários, clientes, parceiros, eventos, calendário, documentos e relatórios.
 
 ## ✨ Funcionalidades
